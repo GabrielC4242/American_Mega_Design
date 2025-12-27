@@ -1,0 +1,52 @@
+
+--------------------------------------------------------------------------------------------------------------------------------------
+Problematica: 
+
+Las piezas diseñadas de la empresa tienen una diferencia de unidades metricas, debido al uso diferencial de pulgadas, que usa la maquinaria americana
+y centimetros, que las piezas de muebles utilizan
+
+--------------------------------------------------------------------------------------------------------------------------------------
+Algoritmo: 
+
+
+1- Pedir al usuario las medidas de los muebles en Cms
+2- Convertir las unidades de medida de Cms a pulgadas
+3- Mostrar el resultado final en pulgadas
+
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+Pseudocodigo:
+
+Inicio del programa
+
+
+1- Pedir al usuario las medidas de los muebles en Cms
+    Mostrar mensaje: " Por favor ingrese las medidas del correspondiente mueble en Cms: "
+
+    nueva_medida = cms / 2.54
+    
+2- Convertir las unidades de medida de Cms a pulgadas
+    Realizar la conversion de cms a pulgadas
+   
+
+3- 3- Mostrar el resultado final en pulgadas
+    Mostrar mensaje: "Las medidas ingresadas, corresponden a: " , nueva_medida , "pulgadas" 
+
+
+Fin del Programa
+
+
+
+
+
+
+
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------------------------------------------------------------
+
+--------------------------------------------------------------------------------------------------------------------------------------
